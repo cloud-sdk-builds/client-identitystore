@@ -1,12 +1,12 @@
 # 🟡 Community Browser CDN Build – JavaScript SDK Client Package
 
 This repository provides a **community-maintained, browser-ready distribution** of the npm module
-[`@aws-sdk/client-identitystore`](https://www.npmjs.com/package/@aws-sdk/client-identitystore/v/3.1192.0).
+[`@aws-sdk/client-identitystore`](https://www.npmjs.com/package/@aws-sdk/client-identitystore/v/3.1193.0).
 
 Refer to the links below for detailed documentation:
 - All Services - [https://cloud-sdk-builds.github.io](https://cloud-sdk-builds.github.io/)
 - @aws-sdk/client-identitystore - [https://cloud-sdk-builds.github.io/?sdk=client-identitystore](https://cloud-sdk-builds.github.io/?sdk=client-identitystore)
-- @aws-sdk/client-identitystore v3.1192.0 - [https://cloud-sdk-builds.github.io/?sdk=client-identitystore&version=3.1192.0](https://cloud-sdk-builds.github.io/?sdk=client-identitystore&version=3.1192.0)
+- @aws-sdk/client-identitystore v3.1193.0 - [https://cloud-sdk-builds.github.io/?sdk=client-identitystore&version=3.1193.0](https://cloud-sdk-builds.github.io/?sdk=client-identitystore&version=3.1193.0)
 
 Each package is **automatically built and published to a CDN**, allowing developers to use the SDK client **directly in browsers** with **zero bundling or build steps**.
 
@@ -33,13 +33,13 @@ You can use this package directly in the browser via **jsDelivr** using an **imp
 CDN URL
 
 ```text
-https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-identitystore@3.1192.0/index.min.mjs
+https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-identitystore@3.1193.0/index.min.mjs
 ```
 
 SRI SHA Hash
 
 ```text
-sha384-aUfc7nb4/zXy6nISp/CrR7bDp+XHMbuHEtpZMQK7VT/lGc3pAgP8m5LRRXtO2FJY
+sha384-FpiZU6HipZydo2+R260e36t6uxjpNcVn41bcKxDS1B8vAlriQlX6gn8yMmgSI7rD
 ```
 
 ### 📌 Latest Version
@@ -66,10 +66,10 @@ ImportMap
 <script type="importmap">
       {
         "imports": {
-            "@aws-sdk/client-identitystore": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-identitystore@3.1192.0/index.min.mjs"
+            "@aws-sdk/client-identitystore": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-identitystore@3.1193.0/index.min.mjs"
         },
           "integrity": {
-            "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-identitystore@3.1192.0/index.min.mjs": "sha384-aUfc7nb4/zXy6nISp/CrR7bDp+XHMbuHEtpZMQK7VT/lGc3pAgP8m5LRRXtO2FJY"
+            "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-identitystore@3.1193.0/index.min.mjs": "sha384-FpiZU6HipZydo2+R260e36t6uxjpNcVn41bcKxDS1B8vAlriQlX6gn8yMmgSI7rD"
         }
       }
 </script>
@@ -86,10 +86,10 @@ Full Importmap Example
             <script type="importmap">
                   {
                     "imports": {
-                        "@aws-sdk/client-identitystore": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-identitystore@3.1192.0/index.min.mjs"
+                        "@aws-sdk/client-identitystore": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-identitystore@3.1193.0/index.min.mjs"
                     },
                       "integrity": {
-                        "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-identitystore@3.1192.0/index.min.mjs": "sha384-aUfc7nb4/zXy6nISp/CrR7bDp+XHMbuHEtpZMQK7VT/lGc3pAgP8m5LRRXtO2FJY"
+                        "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-identitystore@3.1193.0/index.min.mjs": "sha384-FpiZU6HipZydo2+R260e36t6uxjpNcVn41bcKxDS1B8vAlriQlX6gn8yMmgSI7rD"
                     }
                   }
             </script>
@@ -156,7 +156,7 @@ Replace
 
 When using CDN builds in production environments:
 
-* Always pin to a specific version (`@3.1192.0`)
+* Always pin to a specific version (`@3.1193.0`)
 * Avoid using `latest` in production to prevent unexpected breaking changes
 
 ---
@@ -176,7 +176,7 @@ https://github.com/cloud-sdk-builds/.github/issues
 This distribution follows the license terms included in the repository:
 
 ```
-https://github.com/cloud-sdk-builds/client-identitystore/blob/refs/tags/3.1192.0/LICENSE
+https://github.com/cloud-sdk-builds/client-identitystore/blob/refs/tags/3.1193.0/LICENSE
 ```
 
 ---
